@@ -237,8 +237,8 @@ MIT License - Feel free to use and modify!
 
 ## 📧 Contact
 
-**Team:** [Your Team Name]  
-**GitHub:** [@yourusername](https://github.com/yourusername)
+**Team:** [PHOENIX08]  
+**GitHub:** [@Siddhantpal08](https://github.com/Siddhantpal08)
 
 ---
 
